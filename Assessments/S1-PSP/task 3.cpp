@@ -10,10 +10,10 @@ int viewMenu(int choice){ //displaying menu to user
 }
 
 int earnPoints(int balance){
-    balance = 0;
-    int updatedBalance = balance + 1; //starting reward points
+    int updatedBalance;
+    updatedBalance = updatedBalance + 1; //starting reward points
     cout << "1 point has been added to you account" <<endl;
-    return updatedBalance;
+    return balance;
 }
 
 int redeemPoints(int balance, int updatedBalance, int redeemPoints){
@@ -39,11 +39,12 @@ int redeemPoints(int balance, int updatedBalance, int redeemPoints){
     //int updatedBalance = balance - 1
 }
 
-void displayPoints(){
-
+void displayPoints(int balance){
+    cout << "current balance: " << balance <<endl;
 }
 
 int main(){
+    int balance = 10;
     int choose;
 
     while (viewMenu(choose) != 4){
@@ -64,7 +65,7 @@ int main(){
                 displayPoints();
                 break;
             case 4:
-                cout << "goodbye for now" <<endl;
+                cout << "current balance: " << balance << "\ngoodbye for now!" <<endl;
                 break;
         }
     }
