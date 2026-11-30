@@ -7,15 +7,14 @@ void viewMenu(){ //displaying menu to user
 }
 
 int earnPoints(int balance){
-    int updatedBalance; //defining variable to be used
-    updatedBalance = updatedBalance + 1; //adding one point each time
+    balance = balance + 1; //adding one point each time
     cout << "1 point has been added to you account" <<endl;
     return balance;
 }
 
-int redeemPoints(int balance, int updatedBalance, int redeemPoints){
+int redeemPoints(int balance){
     cout << "enter how many points you would like to redeem" <<endl;
-    cin >> redeemPoints;
+    cin >> balance;
 
     //input validtion vv
     while (cin.fail()) {
@@ -50,10 +49,10 @@ int main(){
                     //calling viewMenu function so that choice can be used in the switch case statement
         switch(choose){ // wouldnt work calling the function outside the switch case statement
             case 1:
-                earnPoints(balance);
+                balance = earnPoints(balance);
                 break;
             case 2:
-                redeemPoints(balance);
+                balance = redeemPoints(balance);
                 break;
             case 3: 
                 displayPoints(balance); //calling displayPoints function to do its job
