@@ -47,7 +47,9 @@ int main(){
     int balance = 10; //setting initial balance
     int choose;
 
-    while (viewMenu(choose) != 4){ //until program exits it will keep running
+    do{
+        viewMenu();
+        cin >> choose; //until program exits it will keep running
                     //calling viewMenu function so that choice can be used in the switch case statement
         switch(viewMenu(choose)){ // wouldnt work calling the function outside the switch case statement
             case 1:
@@ -60,14 +62,14 @@ int main(){
                 //cout << "stuff" <<endl;
                 break;
             case 3: 
-                cout<<"nsakjsd"<<endl;
+                //cout<<"nsakjsd"<<endl;
                 displayPoints(balance); //calling displayPoints function to do its job
                 break;
             case 4:
                 cout << "current balance: " << balance << "\ngoodbye for now!" <<endl;
                 break; //approprtiate goodbye message ^^ 
         }
-    }
+    }while (choose != 4);
 
     return 0;
 }
