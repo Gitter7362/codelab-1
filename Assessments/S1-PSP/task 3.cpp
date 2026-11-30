@@ -29,7 +29,7 @@ int redeemPoints(int balance){
         balance = balance - redeemPoints; //taking the points wanted to be redeemed out of the account
         cout << redeemPoints << " point(s) have been redeemed" <<endl;
     }else{
-        cout << "you don't have enough points in your balance to redeem: " << redeemPoints << "points" <<endl;
+        cout << "you don't have enough points in your balance to redeem: " << redeemPoints << " points" <<endl;
     }
     return balance;
 }
