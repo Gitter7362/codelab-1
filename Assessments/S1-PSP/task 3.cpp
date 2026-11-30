@@ -13,26 +13,26 @@ int earnPoints(int balance){
 }
 
 int redeemPoints(int balance){
+    int redeemPoints;
     cout << "enter how many points you would like to redeem" <<endl;
-    cin >> balance;
+    cin >> redeemPoints;
 
     //input validtion vv
     while (cin.fail()) {
-    cout << "Invalid input" << endl;
-    cin.clear(); //clear bad input flag
-    cin.ignore(1000, '\n'); //ignore input
-    cin >> redeemPoints; //get number again
+        cout << "Invalid input" << endl;
+        cin.clear(); //clear bad input flag
+        cin.ignore(1000, '\n'); //ignore input
+        cin >> redeemPoints; //get number again
     }//this chunk of code ^^^^ was taken from from resources
     
-    if (balance >= redeemPoints){
-        updatedBalance = balance - redeemPoints;
+    if (balance >= redeemPoints){ //making sure there are enough points to redeem
+        balance = balance - redeemPoints; //taking the points wanted to be redeemed out of the account
+        cout << "point(s) have been redeemed successfully" <<endl;
     }else{
         cout << "you don't have enough points in your balance to redeem: " << redeemPoints << "points" <<endl;
     }
     cout << redeemPoints << " point(s) have been redeemed" <<endl;
-    return updatedBalance;
-    //cout << "Input number: " << redeemPoints << endl;
-    //int updatedBalance = balance - 1
+    return balance;
 }
 
 void displayPoints(int balance){
