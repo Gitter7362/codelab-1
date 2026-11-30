@@ -44,29 +44,28 @@ void displayPoints(int balance){
 }
 
 int main(){
-    int balance = 10;
+    int balance = 10; //setting initial balance
     int choose;
 
-    while (viewMenu(choose) != 4){
-                    //calling function so that choice can be used in the switch case statement
+    while (viewMenu(choose) != 4){ //until program exits it will keep running
+                    //calling viewMenu function so that choice can be used in the switch case statement
         switch(viewMenu(choose)){ // wouldnt work calling the function outside the switch case statement
             case 1:
-                int userBalance;
-                earnPoints(userBalance);
-                cout<<"me"<<endl;
+                earnPoints(balance);
+                //cout<<"me"<<endl;
                 break;
             case 2:
                 cout<<"you"<<endl;
-                //redeemPoints();
+                //redeemPoints(balance);
                 //cout << "stuff" <<endl;
                 break;
             case 3: 
                 cout<<"nsakjsd"<<endl;
-                displayPoints();
+                displayPoints(balance); //calling displayPoints function to do its job
                 break;
             case 4:
                 cout << "current balance: " << balance << "\ngoodbye for now!" <<endl;
-                break;
+                break; //approprtiate goodbye message ^^ 
         }
     }
 
