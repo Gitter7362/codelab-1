@@ -2,11 +2,11 @@
 #include <string>
 using namespace std;
 
-int viewMenu(int choice){ //displaying menu to user
+void viewMenu(){ //displaying menu to user
     cout << "1: earn points\n2: redeem points\n3: view points balance\n4: exit" <<endl;
-    cin >> choice; //choice from the user 
-    int choose = choice;
-    return choose; //returning value
+    //cin >> choice; //choice from the user 
+    //int choose = choice;
+    //return choose; //returning value
 }
 
 int earnPoints(int balance){
@@ -51,7 +51,7 @@ int main(){
         viewMenu();
         cin >> choose; //until program exits it will keep running
                     //calling viewMenu function so that choice can be used in the switch case statement
-        switch(viewMenu(choose)){ // wouldnt work calling the function outside the switch case statement
+        switch(choose){ // wouldnt work calling the function outside the switch case statement
             case 1:
                 earnPoints(balance);
                 //cout<<"me"<<endl;
