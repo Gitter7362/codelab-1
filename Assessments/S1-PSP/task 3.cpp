@@ -12,6 +12,7 @@ int viewMenu(int choice){ //displaying menu to user
 int earnPoints(int balance){
     balance = 0;
     int updatedBalance = balance + 1; //starting reward points
+    cout << "1 point has been added to you account" <<endl;
     return updatedBalance;
 }
 
@@ -32,17 +33,13 @@ int redeemPoints(int balance, int updatedBalance, int redeemPoints){
     }else{
         cout << "you don't have enough points in your balance to redeem: " << redeemPoints << "points" <<endl;
     }
-
+    cout << redeemPoints << " point(s) have been redeemed" <<endl;
     return updatedBalance;
     //cout << "Input number: " << redeemPoints << endl;
     //int updatedBalance = balance - 1
 }
 
 void displayPoints(){
-
-}
-
-void exit(){
 
 }
 
@@ -59,7 +56,7 @@ int main(){
                 break;
             case 2:
                 cout<<"you"<<endl;
-                redeemPoints();
+                //redeemPoints();
                 //cout << "stuff" <<endl;
                 break;
             case 3: 
@@ -67,6 +64,7 @@ int main(){
                 displayPoints();
                 break;
             case 4:
+                cout << "goodbye for now" <<endl;
                 break;
         }
     }
