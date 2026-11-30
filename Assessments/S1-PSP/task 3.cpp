@@ -4,14 +4,11 @@ using namespace std;
 
 void viewMenu(){ //displaying menu to user
     cout << "1: earn points\n2: redeem points\n3: view points balance\n4: exit" <<endl;
-    //cin >> choice; //choice from the user 
-    //int choose = choice;
-    //return choose; //returning value
 }
 
 int earnPoints(int balance){
-    int updatedBalance;
-    updatedBalance = updatedBalance + 1; //starting reward points
+    int updatedBalance; //defining variable to be used
+    updatedBalance = updatedBalance + 1; //adding one point each time
     cout << "1 point has been added to you account" <<endl;
     return balance;
 }
@@ -54,15 +51,11 @@ int main(){
         switch(choose){ // wouldnt work calling the function outside the switch case statement
             case 1:
                 earnPoints(balance);
-                //cout<<"me"<<endl;
                 break;
             case 2:
-                cout<<"you"<<endl;
-                //redeemPoints(balance);
-                //cout << "stuff" <<endl;
+                redeemPoints(balance);
                 break;
             case 3: 
-                //cout<<"nsakjsd"<<endl;
                 displayPoints(balance); //calling displayPoints function to do its job
                 break;
             case 4:
