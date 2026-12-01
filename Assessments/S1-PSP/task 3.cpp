@@ -9,7 +9,7 @@ void viewMenu(){ //displaying menu to user
 int earnPoints(int balance){
     balance = balance + 1; //adding one point each time
     cout << "1 point has been added to you account" <<endl;
-    return balance;
+    return balance; 
 }
 
 int redeemPoints(int balance){

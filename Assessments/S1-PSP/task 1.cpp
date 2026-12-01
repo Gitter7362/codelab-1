@@ -38,7 +38,8 @@ int main(){
         case 7:
             cout << "this is Gigabit+ speed" <<endl;
             break;
-
+        default:
+            cout << "enter a valid input" <<endl; //for invalid inputs, will display when number entered is out range of the switch case
     }
 
     return 0;
