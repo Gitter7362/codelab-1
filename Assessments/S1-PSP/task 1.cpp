@@ -7,13 +7,14 @@ int main(){
 
     cout << "enter your internet download speed\n1: < 5 mb/s\n2: 5 - 24 mb/s\n3: 25 - 49 mb/s\n4: 50 - 99 mb/s\n5: 100 - 499mb/s\n6: 500 - 999 mb/s\n7: > 1000 mb/s" <<endl;
     cin >> mbs;
-
+    //input validation from resources vvv
     while (cin.fail()) { //input validation from resources
         cout << "Invalid input" << endl;
         cin.clear(); //clear bad input flag
         cin.ignore(1000, '\n'); //ignore input
         cin >> mbs; //get number again
     }
+    //input validation code ^^
 
     switch(mbs){
         case 1: 
