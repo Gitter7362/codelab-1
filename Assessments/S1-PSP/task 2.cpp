@@ -1,5 +1,5 @@
 #include <iostream>
-#include <string> //always include these libraries incase thy are needed
+#include <string> //always include these libraries incase they are needed
 using namespace std;
 
 int main(){
